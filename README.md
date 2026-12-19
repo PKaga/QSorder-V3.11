@@ -1,3 +1,6 @@
+<img width="1660" height="932" alt="image" src="https://github.com/user-attachments/assets/654021fc-efd4-49b3-a322-90c2868fb261" />
+
+
 QSOrder 3.0 – Python 3.11/3.12 port with a PyQt5 interface
 Contest QSO recorder for N1MM Logger+ / TR4W. Based on k3it/qsorder v2.15 by Vasiliy Gokoyev, K3IT. License: GPL-3.0 (see LICENSE).
 
