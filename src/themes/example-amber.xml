@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- QSOrder colour theme. Edit the colour values (#RRGGBB) and load the file
+     with Theme > Load theme from XML ... Colours you leave out are taken from
+     the theme named in 'base' (Dark, Light or Colorblind). -->
+<qsorder-theme version="1" name="Example - Amber" base="Dark">
+  <!-- Window background -->
+  <color name="background" value="#1e1a16"/>
+  <!-- Normal text -->
+  <color name="text" value="#f1e9dd"/>
+  <!-- Secondary text, table headers, captions -->
+  <color name="muted" value="#b3a695"/>
+  <!-- Menu bar, status bar and the separators between docks -->
+  <color name="chrome" value="#14110e"/>
+  <!-- Cards, group boxes, menus -->
+  <color name="panel" value="#2a241d"/>
+  <!-- Dock title bars and table header -->
+  <color name="title_bar" value="#352d24"/>
+  <!-- Input fields and the log -->
+  <color name="input" value="#171310"/>
+  <!-- Borders of input fields, slider grooves -->
+  <color name="border" value="#4d4132"/>
+  <!-- Headings, dock titles, big numbers, focus frame -->
+  <color name="accent" value="#ffb347"/>
+  <!-- Selected table row and selected list entries -->
+  <color name="selection" value="#a8641a"/>
+  <!-- Text on selected rows -->
+  <color name="selection_text" value="#ffffff"/>
+  <!-- Highlighted menu entry -->
+  <color name="hover" value="#4a3822"/>
+  <!-- Normal buttons -->
+  <color name="button" value="#3b3228"/>
+  <!-- Text on normal buttons -->
+  <color name="button_text" value="#f1e9dd"/>
+  <!-- Main action button (Start / Play), checked boxes, slider fill -->
+  <color name="primary" value="#9c5f12"/>
+  <!-- Text on the main action button -->
+  <color name="primary_text" value="#ffffff"/>
+  <!-- Stop button -->
+  <color name="danger" value="#a8434b"/>
+  <!-- Text on the stop button -->
+  <color name="danger_text" value="#ffffff"/>
+  <!-- Status 'Recording' -->
+  <color name="status_on" value="#8fd694"/>
+  <!-- Status 'Starting' / 'Stopping' -->
+  <color name="status_busy" value="#ffd27a"/>
+  <!-- Status 'Error' -->
+  <color name="status_error" value="#ff8a80"/>
+  <!-- Table rows -->
+  <color name="table_bg" value="#221d17"/>
+  <!-- Alternate table rows -->
+  <color name="table_alt" value="#2a241d"/>
+  <!-- Border of check boxes -->
+  <color name="check_border" value="#8a7a65"/>
+  <!-- Slider handle -->
+  <color name="slider_handle" value="#f1e9dd"/>
+  <!-- Scroll bar handle -->
+  <color name="scroll_handle" value="#52463a"/>
+</qsorder-theme>
